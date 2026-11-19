@@ -1,25 +1,20 @@
 defaultPlacement: end
 enableVersioning: true
 entryTypes:
-  - 5dd08fc8-3ea4-4582-952f-4c0f7ebf409e # Category
+  -
+    uid: 5dd08fc8-3ea4-4582-952f-4c0f7ebf409e # Category
 handle: blogCategories
 maxAuthors: 1
+minAuthors: 1
 name: 'Blog Categories'
 previewTargets:
   -
-    __assoc__:
-      -
-        - label
-        - 'Category Feed'
-      -
-        - urlFormat
-        - '{uri}'
-      -
-        - refresh
-        - '1'
+    label: 'Category Feed'
+    refresh: '1'
+    urlFormat: '{uri}'
 propagationMethod: all
 siteSettings:
-  58ccb571-6c72-449f-8e7b-6f43c5d416b3: # Nuxt Starter
+  58ccb571-6c72-449f-8e7b-6f43c5d416b3: # $CRAFT_SITE_NAME
     enabledByDefault: true
     hasUrls: true
     template: null
