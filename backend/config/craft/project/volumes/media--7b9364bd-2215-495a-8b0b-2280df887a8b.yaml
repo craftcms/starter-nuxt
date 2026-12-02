@@ -1,5 +1,6 @@
 altTranslationKeyFormat: null
 altTranslationMethod: none
+disk: cloud
 fieldLayouts:
   4278d19f-4684-4b69-accb-a46c7d8a5c32:
     tabs:
@@ -58,7 +59,6 @@ fieldLayouts:
         name: Content
         uid: b16c4140-39f5-4220-b0a1-e83126b7daaf
         userCondition: null
-fs: cloud
 handle: media
 hasUrls: true
 name: Media

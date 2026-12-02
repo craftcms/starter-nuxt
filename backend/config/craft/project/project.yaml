@@ -1,6 +1,22 @@
-dateModified: 1795033175
+dateModified: 1796243906
 elementSources:
   CraftCms\Cms\Entry\Elements\Entry:
+    - disabled: true
+      key: 'section:998bf681-e007-4f7e-a525-863e01a38560' # Blog
+      page: Singles
+      type: native
+    - disabled: true
+      key: 'section:bd99645a-4524-40e4-83dc-c6b12e023bab' # Global
+      page: Singles
+      type: native
+    - disabled: true
+      key: 'section:aef20f9c-5c84-4c50-8a18-acf0452db62f' # Guestbook
+      page: Singles
+      type: native
+    - disabled: true
+      key: 'section:cdad2202-5d55-49ba-995e-962503f5887f' # Home
+      page: Singles
+      type: native
     - condition:
         class: CraftCms\Cms\Entry\Conditions\EntryCondition
         conditionRules:
@@ -15,9 +31,11 @@ elementSources:
         - asc
       key: 'custom:6d0e2f9b-417a-4d0c-b23f-affe43c388c0'
       label: Global
+      page: Entries
       tableAttributes: '-'
       type: custom
     - heading: Pages
+      page: Entries
       type: heading
     - condition:
         class: CraftCms\Cms\Entry\Conditions\EntryCondition
@@ -36,6 +54,7 @@ elementSources:
         - asc
       key: 'custom:bef75f27-face-4b86-af9e-61d96538bfed'
       label: 'Default pages'
+      page: Entries
       tableAttributes: '-'
       type: custom
     - defaultSort:
@@ -43,6 +62,7 @@ elementSources:
         - asc
       disabled: false
       key: 'section:c4b4f50d-7d62-4a4c-bbf8-7aae00fd82c7' # Pages
+      page: Entries
       tableAttributes:
         - status
         - postDate
@@ -50,12 +70,14 @@ elementSources:
         - link
       type: native
     - heading: Channels
+      page: Entries
       type: heading
     - defaultSort:
         - postDate
         - desc
       disabled: false
       key: 'section:6ba54824-1c3f-454f-8830-f6cea379bee4' # Blog Posts
+      page: Entries
       tableAttributes:
         - status
         - postDate
@@ -63,12 +85,14 @@ elementSources:
         - link
       type: native
     - key: 'section:70b2614b-639a-4de2-8c11-3851d36d6f8c' # Blog Categories
+      page: Entries
       type: native
     - defaultSort:
         - postDate
         - desc
       disabled: false
       key: 'section:3e2a1a6f-88ea-477b-936d-39393f2d594f' # Guestbook Posts
+      page: Entries
       tableAttributes:
         - status
         - postDate
@@ -76,21 +100,14 @@ elementSources:
         - link
       type: native
     - heading: Everything
+      page: Entries
       type: heading
-    - defaultSort:
-        - title
-        - asc
-      disabled: true
-      key: singles
-      tableAttributes:
-        - status
-        - link
-      type: native
     - defaultSort:
         - postDate
         - desc
       disabled: false
       key: '*'
+      page: Entries
       tableAttributes:
         - status
         - section
@@ -99,6 +116,7 @@ elementSources:
         - link
       type: native
     - heading: ''
+      page: Entries
       type: heading
 email:
   fromEmail: travis@pixelandtonic.com
@@ -148,5 +166,5 @@ system:
   edition: solo
   name: $APP_NAME
   retryDuration: null
-  schemaVersion: 6.0.0.36
+  schemaVersion: 6.0.0.45
   timeZone: America/Los_Angeles

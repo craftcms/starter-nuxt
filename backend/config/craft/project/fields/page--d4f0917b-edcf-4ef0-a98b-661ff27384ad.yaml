@@ -13,7 +13,10 @@ settings:
   showCardsInGrid: false
   showSiteMenu: true
   sources:
-    - singles
+    - 'section:998bf681-e007-4f7e-a525-863e01a38560' # Blog
+    - 'section:bd99645a-4524-40e4-83dc-c6b12e023bab' # Global
+    - 'section:aef20f9c-5c84-4c50-8a18-acf0452db62f' # Guestbook
+    - 'section:cdad2202-5d55-49ba-995e-962503f5887f' # Home
   targetSiteId: null
   validateRelatedElements: false
   viewMode: list
